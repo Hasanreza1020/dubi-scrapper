@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Highlight animation for new table rows */
+@keyframes highlight {
+  0% {
+    background-color: rgba(251, 146, 60, 0.15);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+.animate-highlight {
+  animation: highlight 2s ease-out;
+}
+
+/* Shared settings input style */
+.settings-input {
+  width: 100%;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  color: white;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.settings-input::placeholder {
+  color: #4b5563;
+}
+.settings-input:focus {
+  border-color: #f97316;
+  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.2);
+}
+.settings-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
